@@ -1,134 +1,143 @@
-﻿namespace ScoreCalculator
+﻿
+namespace ChangeCalculator
 {
     partial class Form1
     {
         private System.ComponentModel.IContainer components = null;
-        private System.Windows.Forms.Label lblScore;
-        private System.Windows.Forms.TextBox txtScore;
-        private System.Windows.Forms.Button btnAdd;
-        private System.Windows.Forms.Button btnClear;
-        private System.Windows.Forms.Button btnExit;
-        private System.Windows.Forms.Label lblTotal;
-        private System.Windows.Forms.TextBox txtTotal;
-        private System.Windows.Forms.Label lblCount;
-        private System.Windows.Forms.TextBox txtCount;
-        private System.Windows.Forms.Label lblAverage;
-        private System.Windows.Forms.TextBox txtAverage;
+
+        private Label lblAmount;
+        private TextBox txtAmount;
+        private Button btnCalculate;
+        private Button btnExit;
+        private Label lblQuarters, lblDimes, lblNickels, lblPennies;
+        private Label lblQuartersResult, lblDimesResult, lblNickelsResult, lblPenniesResult;
 
         protected override void Dispose(bool disposing)
         {
-            if (disposing && (components != null))
-            {
-                components.Dispose();
-            }
+            if (disposing && (components != null)) components.Dispose();
             base.Dispose(disposing);
         }
 
         private void InitializeComponent()
         {
-            this.lblScore = new System.Windows.Forms.Label();
-            this.txtScore = new System.Windows.Forms.TextBox();
-            this.btnAdd = new System.Windows.Forms.Button();
-            this.btnClear = new System.Windows.Forms.Button();
-            this.btnExit = new System.Windows.Forms.Button();
-            this.lblTotal = new System.Windows.Forms.Label();
-            this.txtTotal = new System.Windows.Forms.TextBox();
-            this.lblCount = new System.Windows.Forms.Label();
-            this.txtCount = new System.Windows.Forms.TextBox();
-            this.lblAverage = new System.Windows.Forms.Label();
-            this.txtAverage = new System.Windows.Forms.TextBox();
+            this.lblAmount = new Label();
+            this.txtAmount = new TextBox();
+            this.btnCalculate = new Button();
+            this.btnExit = new Button();
+            this.lblQuarters = new Label();
+            this.lblDimes = new Label();
+            this.lblNickels = new Label();
+            this.lblPennies = new Label();
+            this.lblQuartersResult = new Label();
+            this.lblDimesResult = new Label();
+            this.lblNickelsResult = new Label();
+            this.lblPenniesResult = new Label();
             this.SuspendLayout();
 
-            // lblScore
-            this.lblScore.AutoSize = true;
-            this.lblScore.Location = new System.Drawing.Point(25, 25);
-            this.lblScore.Name = "lblScore";
-            this.lblScore.Size = new System.Drawing.Size(38, 13);
-            this.lblScore.Text = "Score:";
+            // lblAmount
+            this.lblAmount.AutoSize = true;
+            this.lblAmount.Location = new System.Drawing.Point(30, 30);
+            this.lblAmount.Text = "Enter amount in cents:";
 
-            // txtScore
-            this.txtScore.Location = new System.Drawing.Point(100, 22);
-            this.txtScore.Name = "txtScore";
-            this.txtScore.Size = new System.Drawing.Size(100, 20);
+            // txtAmount
+            this.txtAmount.Location = new System.Drawing.Point(180, 27);
+            this.txtAmount.Name = "txtAmount";
 
-            // btnAdd
-            this.btnAdd.Location = new System.Drawing.Point(25, 60);
-            this.btnAdd.Name = "btnAdd";
-            this.btnAdd.Size = new System.Drawing.Size(55, 23);
-            this.btnAdd.Text = "Add";
-            this.btnAdd.Click += new System.EventHandler(this.btnAdd_Click);
-
-            // btnClear
-            this.btnClear.Location = new System.Drawing.Point(90, 60);
-            this.btnClear.Name = "btnClear";
-            this.btnClear.Size = new System.Drawing.Size(55, 23);
-            this.btnClear.Text = "Clear";
-            this.btnClear.Click += new System.EventHandler(this.btnClear_Click);
+            // btnCalculate
+            this.btnCalculate.Text = "Calculate";
+            this.btnCalculate.Location = new System.Drawing.Point(30, 70);
+            this.btnCalculate.Click += new System.EventHandler(this.btnCalculate_Click);
 
             // btnExit
-            this.btnExit.Location = new System.Drawing.Point(155, 60);
-            this.btnExit.Name = "btnExit";
-            this.btnExit.Size = new System.Drawing.Size(55, 23);
             this.btnExit.Text = "Exit";
+            this.btnExit.Location = new System.Drawing.Point(180, 70);
             this.btnExit.Click += new System.EventHandler(this.btnExit_Click);
 
-            // lblTotal
-            this.lblTotal.AutoSize = true;
-            this.lblTotal.Location = new System.Drawing.Point(25, 100);
-            this.lblTotal.Name = "lblTotal";
-            this.lblTotal.Size = new System.Drawing.Size(69, 13);
-            this.lblTotal.Text = "Score Total:";
+            // lblQuarters
+            this.lblQuarters.AutoSize = true;
+            this.lblQuarters.Location = new System.Drawing.Point(30, 120);
+            this.lblQuarters.Text = "Quarters:";
 
-            // txtTotal
-            this.txtTotal.Location = new System.Drawing.Point(100, 97);
-            this.txtTotal.Name = "txtTotal";
-            this.txtTotal.ReadOnly = true;
-            this.txtTotal.Size = new System.Drawing.Size(100, 20);
+            // lblQuartersResult
+            this.lblQuartersResult.AutoSize = true;
+            this.lblQuartersResult.Location = new System.Drawing.Point(180, 120);
 
-            // lblCount
-            this.lblCount.AutoSize = true;
-            this.lblCount.Location = new System.Drawing.Point(25, 130);
-            this.lblCount.Name = "lblCount";
-            this.lblCount.Size = new System.Drawing.Size(71, 13);
-            this.lblCount.Text = "Score Count:";
+            // lblDimes
+            this.lblDimes.AutoSize = true;
+            this.lblDimes.Location = new System.Drawing.Point(30, 150);
+            this.lblDimes.Text = "Dimes:";
 
-            // txtCount
-            this.txtCount.Location = new System.Drawing.Point(100, 127);
-            this.txtCount.Name = "txtCount";
-            this.txtCount.ReadOnly = true;
-            this.txtCount.Size = new System.Drawing.Size(100, 20);
+            // lblDimesResult
+            this.lblDimesResult.AutoSize = true;
+            this.lblDimesResult.Location = new System.Drawing.Point(180, 150);
 
-            // lblAverage
-            this.lblAverage.AutoSize = true;
-            this.lblAverage.Location = new System.Drawing.Point(25, 160);
-            this.lblAverage.Name = "lblAverage";
-            this.lblAverage.Size = new System.Drawing.Size(82, 13);
-            this.lblAverage.Text = "Average Score:";
+            // lblNickels
+            this.lblNickels.AutoSize = true;
+            this.lblNickels.Location = new System.Drawing.Point(30, 180);
+            this.lblNickels.Text = "Nickels:";
 
-            // txtAverage
-            this.txtAverage.Location = new System.Drawing.Point(100, 157);
-            this.txtAverage.Name = "txtAverage";
-            this.txtAverage.ReadOnly = true;
-            this.txtAverage.Size = new System.Drawing.Size(100, 20);
+            // lblNickelsResult
+            this.lblNickelsResult.AutoSize = true;
+            this.lblNickelsResult.Location = new System.Drawing.Point(180, 180);
+
+            // lblPennies
+            this.lblPennies.AutoSize = true;
+            this.lblPennies.Location = new System.Drawing.Point(30, 210);
+            this.lblPennies.Text = "Pennies:";
+
+            // lblPenniesResult
+            this.lblPenniesResult.AutoSize = true;
+            this.lblPenniesResult.Location = new System.Drawing.Point(180, 210);
 
             // Form1
-            this.ClientSize = new System.Drawing.Size(234, 200);
-            this.Controls.Add(this.lblScore);
-            this.Controls.Add(this.txtScore);
-            this.Controls.Add(this.btnAdd);
-            this.Controls.Add(this.btnClear);
+            this.ClientSize = new System.Drawing.Size(350, 270);
+            this.Controls.Add(this.lblAmount);
+            this.Controls.Add(this.txtAmount);
+            this.Controls.Add(this.btnCalculate);
             this.Controls.Add(this.btnExit);
-            this.Controls.Add(this.lblTotal);
-            this.Controls.Add(this.txtTotal);
-            this.Controls.Add(this.lblCount);
-            this.Controls.Add(this.txtCount);
-            this.Controls.Add(this.lblAverage);
-            this.Controls.Add(this.txtAverage);
-            this.Name = "Form1";
-            this.Text = "Score Calculator";
+            this.Controls.Add(this.lblQuarters);
+            this.Controls.Add(this.lblQuartersResult);
+            this.Controls.Add(this.lblDimes);
+            this.Controls.Add(this.lblDimesResult);
+            this.Controls.Add(this.lblNickels);
+            this.Controls.Add(this.lblNickelsResult);
+            this.Controls.Add(this.lblPennies);
+            this.Controls.Add(this.lblPenniesResult);
+            this.Text = "Change Calculator";
             this.ResumeLayout(false);
             this.PerformLayout();
         }
+
+        private void btnExit_Click(object sender, EventArgs e)
+        {
+            throw new NotImplementedException();
+        }
+
+        private void btnCalculate_Click(object sender, EventArgs e)
+        {
+            if (int.TryParse(txtAmount.Text, out int amount) && amount >= 0)
+            {
+                int quarters = amount / 25;
+                amount %= 25;
+
+                int dimes = amount / 10;
+                amount %= 10;
+
+                int nickels = amount / 5;
+                amount %= 5;
+
+                int pennies = amount;
+
+                lblQuartersResult.Text = quarters.ToString();
+                lblDimesResult.Text = dimes.ToString();
+                lblNickelsResult.Text = nickels.ToString();
+                lblPenniesResult.Text = pennies.ToString();
+            }
+            else
+            {
+                MessageBox.Show("Please enter a valid non-negative integer.");
+            }
+        }
+
     }
 }
-
